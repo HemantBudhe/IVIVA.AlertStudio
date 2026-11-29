@@ -4,7 +4,7 @@ using System.Text;
 
 namespace IVIVA.Alerts.Domain.Common
 {
-    public abstract class AggregateRoot : Entity
+    public abstract class AggregateRoot : AuditableEntity
     {
         private readonly List<DomainEvent> _domainEvents = [];
 

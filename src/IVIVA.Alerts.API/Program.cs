@@ -16,7 +16,7 @@ builder.Services.AddSwaggerGen();
 
 // Register application layers
 builder.Services.AddApplication();
-builder.Services.AddPersistence();
+builder.Services.AddPersistence(builder.Configuration);
 builder.Services.AddInfrastructure();
 
 var app = builder.Build();
