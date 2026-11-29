@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\IVIVA.Alerts.Domain\IVIVA.Alerts.Domain.csproj" />
+    <ProjectReference Include="..\IVIVA.Alerts.Application\IVIVA.Alerts.Application.csproj" />
+    <ProjectReference Include="..\IVIVA.Alerts.Shared\IVIVA.Alerts.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="5.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Notifications\" />
+    <Folder Include="RecipientResolvers\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

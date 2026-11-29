@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/IVIVA.Alerts.API/IVIVA.Alerts.API.csproj" />
+    <Project Path="src/IVIVA.Alerts.Application/IVIVA.Alerts.Application.csproj" />
+    <Project Path="src/IVIVA.Alerts.Contracts/IVIVA.Alerts.Contracts.csproj" />
+    <Project Path="src/IVIVA.Alerts.Domain/IVIVA.Alerts.Domain.csproj" />
+    <Project Path="src/IVIVA.Alerts.Infrastructure/IVIVA.Alerts.Infrastructure.csproj" />
+    <Project Path="src/IVIVA.Alerts.Persistence/IVIVA.Alerts.Persistence.csproj" />
+    <Project Path="src/IVIVA.Alerts.Shared/IVIVA.Alerts.Shared.csproj" />
+  </Folder>
+</Solution>

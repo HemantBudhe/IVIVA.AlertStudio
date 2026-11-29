@@ -1,0 +1,6 @@
+@IVIVA.Alerts.API_HostAddress = http://localhost:5137
+
+GET {{IVIVA.Alerts.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
